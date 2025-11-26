@@ -1,0 +1,51 @@
+ body { font-family: 'Poppins', sans-serif; }
+    .card-hover:hover { transform: translateY(-10px); box-shadow: 0 25px 50px rgba(0,0,0,0.18); transition: all 0.4s ease; }
+    .doctor-card:hover { transform: translateY(-15px); box-shadow: 0 30px 60px rgba(0,0,0,0.2); transition: all 0.4s ease; }
+    .doctor-card:hover img { transform: scale(1.08); transition: transform 0.5s ease; }
+
+    .footer-link {
+      color: #4b5563;
+      position: relative;
+      display: inline-block;
+      padding: 4px 0;
+      transition: all 0.35s ease;
+    }
+    .footer-link:hover {
+      color: #0D9488;
+      transform: translateX(10px);
+    }
+    .footer-link::before {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: 0;
+      left: 0;
+      background-color: #0D9488;
+      transition: width 0.35s ease;
+    }
+    .footer-link:hover::before {
+      width: 40px;
+    }
+
+    .footer-contact-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 8px 0;
+      transition: all 0.35s ease;
+    }
+    .footer-contact-item i {
+      color: #6b7280;
+      transition: all 0.35s ease;
+      width: 24px;
+    }
+    .footer-contact-item:hover i,
+    .footer-contact-item:hover span {
+      color: #0D9488;
+      transform: translateX(8px);
+    }
+    .footer-contact-item span {
+      color: #4b5563;
+      transition: all 0.35s ease;
+    }

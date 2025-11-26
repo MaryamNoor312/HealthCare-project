@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HealthCare</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-gray-800">
+
+<header class="relative min-h-screen bg-cover bg-center bg-fixed overflow-hidden" 
+        style="background-image: url('https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=1920&h=1080&fit=crop&crop=center&q=80')">
+  <div class="absolute inset-0 bg-teal-500/90"></div>
+
+  <nav class="fixed top-0 left-0 right-0 z-50 px-6 py-5">
+    <div class="max-w-7xl mx-auto">
+      <div class="backdrop-blur-md bg-white/10 rounded-2xl px-6 py-5 shadow-xl border border-white/20">
+        <div class="flex justify-between items-center">
+          <h1 class="text-3xl font-bold text-white">Health<span class="text-orange-400">Care</span></h1>
+
+
+
+          <div class="hidden md:flex items-center gap-10 text-white text-lg font-medium">
+            <a href="#home" class="hover:text-orange-300 transition">Home</a>
+            <a href="#about" class="hover:text-orange-300 transition">About Us</a>
+            <a href="#services" class="hover:text-orange-300 transition">Services</a>
+            <a href="#why" class="hover:text-orange-300 transition">Why Us</a>
+            <a href="#doctors" class="hover:text-orange-300 transition">Doctors</a>
+          </div>
+
+          <a href="#" class="hidden md:block bg-orange-500 hover:bg-orange-600 text-white px-8 py-3 rounded-full font-semibold transition shadow-lg">
+            Contact Us
+          </a>
+
+
+
+          <button id="menuBtn" class="md:hidden text-white text-3xl">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+
+        <div id="mobileMenu" class="md:hidden hidden mt-6 pb-4">
+          <div class="flex flex-col gap-5 text-white text-lg font-medium">
+            <a href="#home" class="hover:text-orange-300 transition py-2">Home</a>
+            <a href="#about" class="hover:text-orange-300 transition py-2">About Us</a>
+            <a href="#services" class="hover:text-orange-300 transition py-2">Services</a>
+            <a href="#why" class="hover:text-orange-300 transition py-2">Why Us</a>
+            <a href="#doctors" class="hover:text-orange-300 transition py-2">Doctors</a>
+            <a href="#" class="bg-orange-500 hover:bg-orange-600 text-white px-8 py-3 rounded-full font-semibold inline-block w-fit mt-4">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="relative max-w-7xl mx-auto px-6 pt-32 pb-20">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <div class="text-white mt-20 lg:mt-32">
+        <h2 class="text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tight"
+            data-aos="fade-up" data-aos-delay="200">
+          Providing an Exceptional<br>
+          <span class="text-orange-400" data-aos="fade-up" data-aos-delay="400">Patient Experience</span>
+        </h2>
+        <p class="mt-8 text-lg md:text-xl text-white/90 max-w-2xl leading-relaxed" data-aos="fade-up" data-aos-delay="600">
+          Welcome, where exceptional patient experiences are our priority. With compassionate care, state-of-the-art facilities, and a patient-centered approach, we're dedicated to your well-being.
+        </p>
+        <div class="mt-10" data-aos="zoom-in" data-aos-delay="900">
+          <a href="#services" class="inline-block bg-orange-500 hover:bg-orange-600 text-white px-10 py-5 rounded-full text-lg font-bold transition shadow-2xl hover:scale-105">
+            See Services
+          </a>
+
+
+
+        </div>
+      </div>
+
+      <div class="flex justify-center lg:justify-end" data-aos="zoom-in" data-aos-delay="1000">
+        <div class="bg-white rounded-3xl shadow-2xl p-8 w-full max-w-md hover:shadow-3xl transition-shadow">
+          <h3 class="text-2xl font-bold text-teal-600 mb-6">Book Now</h3>
+          <form id="heroForm" class="space-y-5">
+            <input type="text" placeholder="First Name" required class="w-full px-6 py-4 rounded-xl bg-gray-50 focus:ring-4 focus:ring-teal-300 transition">
+            <input type="text" placeholder="Last Name" required class="w-full px-6 py-4 rounded-xl bg-gray-50 focus:ring-4 focus:ring-teal-300 transition">
+            <input type="text" placeholder="Address" required class="w-full px-6 py-4 rounded-xl bg-gray-50 focus:ring-4 focus:ring-teal-300 transition">
+            <input type="tel" placeholder="Phone No." required class="w-full px-6 py-4 rounded-xl bg-gray-50 focus:ring-4 focus:ring-teal-300 transition">
+            <button type="submit" class="w-full bg-teal-600 hover:bg-teal-700 text-white py-4 rounded-xl font-bold text-lg shadow-lg hover:scale-105 transition">
+              Book Appointment
+            </button>
+          </form>
+          <p class="mt-4 text-sm text-gray-500 text-center">We will call you to confirm the appointment.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="services" class="py-24 px-6 bg-gray-50">
+  <div class="max-w-7xl mx-auto text-center">
+    <h2 class="text-5xl font-bold" data-aos="fade-up">Our Special Services</h2>
+    <p class="mt-4 text-xl text-gray-600" data-aos="fade-up" data-aos-delay="100">Beyond simply providing medical care, our commitment lies in delivering unparalleled service.</p>
+    <div class="grid md:grid-cols-3 gap-10 mt-16">
+      <div class="bg-white p-10 rounded-3xl shadow-xl card-hover" data-aos="fade-up" data-aos-delay="100">
+        <div class="w-20 h-20 bg-teal-50 rounded-full flex items-center justify-center mx-auto mb-6"><i class="fas fa-vial text-3xl text-teal-600"></i></div>
+
+
+        <h3 class="text-2xl font-bold mb-4">Laboratory Test</h3>
+        <p class="text-gray-600">Accurate Diagnostics, Swift Results: Experience top-notch Laboratory Testing.</p>
+      </div>
+      <div class="bg-white p-10 rounded-3xl shadow-xl card-hover" data-aos="fade-up" data-aos-delay="200">
+        <div class="w-20 h-20 bg-teal-50 rounded-full flex items-center justify-center mx-auto mb-6"><i class="fas fa-heartbeat text-3xl text-teal-600"></i></div>
+        <h3 class="text-2xl font-bold mb-4">Health Check</h3>
+        <p class="text-gray-600">Thorough assessments and expert evaluations to stay proactive about your health.</p>
+      </div>
+      <div class="bg-white p-10 rounded-3xl shadow-xl card-hover" data-aos="fade-up" data-aos-delay="300">
+        <div class="w-20 h-20 bg-teal-50 rounded-full flex items-center justify-center mx-auto mb-6"><i class="fas fa-tooth text-3xl text-teal-600"></i></div>
+        <h3 class="text-2xl font-bold mb-4">General Dentistry</h3>
+        <p class="text-gray-600">Experience comprehensive oral care. Trust us to keep your smile healthy and bright.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="py-24 px-6 bg-gray-50">
+  <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+    <div data-aos="fade-right">
+      <h2 class="text-5xl font-bold mb-8">About Us</h2>
+      <p class="text-lg text-gray-600 leading-relaxed mb-6">Welcome to our healthcare website, your one-stop destination for reliable and comprehensive health care information.</p>
+      <p class="text-lg text-gray-600 leading-relaxed mb-6">Explore our extensive collection of expertly written articles and guides covering a wide range of health topics.</p>
+      <p class="text-lg text-gray-600 leading-relaxed">Discover practical health tips and lifestyle advice to optimize your physical and mental well-being.</p>
+    </div>
+    <div class="overflow-hidden rounded-3xl shadow-2xl" data-aos="fade-left">
+      <img src="./about.jpg" alt="Team" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+    </div>
+  </div>
+</section>
+
+<section id="why" class="py-24 px-6">
+  <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-start">
+    <div class="order-2 lg:order-1 rounded-3xl overflow-hidden shadow-2xl" data-aos="fade-right">
+      <img src="./doc3.jpg" alt="Doctor" class="w-full">
+    </div>
+
+
+
+
+    <div class="order-1 lg:order-2" data-aos="fade-left">
+      <h2 class="text-5xl font-bold mb-6">Why Choose Us</h2>
+      <p class="text-xl text-gray-600 mb-10">With a steadfast commitment to your well-being, our team ensures exceptional patient experiences.</p>
+      <div class="space-y-8">
+        <div class="flex gap-5 card-hover bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
+          <div class="w-16 h-16 bg-teal-50 rounded-2xl flex items-center justify-center text-3xl text-teal-600"><i class="fas fa-heart-pulse"></i></div>
+          <div><h3 class="text-xl font-bold">Intensive Care</h3><p class="text-gray-600">Advanced technology and professional staff.</p></div>
+        </div>
+        <div class="flex gap-5 card-hover bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
+          <div class="w-16 h-16 bg-teal-50 rounded-2xl flex items-center justify-center text-3xl text-teal-600"><i class="fas fa-truck-medical"></i></div>
+          <div><h3 class="text-xl font-bold">Free Ambulance Car</h3><p class="text-gray-600">No financial burden during emergencies.</p></div>
+        </div>
+        <div class="flex gap-5 card-hover bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
+          <div class="w-16 h-16 bg-teal-50 rounded-2xl flex items-center justify-center text-3xl text-teal-600"><i class="fas fa-hospital"></i></div>
+          <div><h3 class="text-xl font-bold">Medical and Surgical</h3><p class="text-gray-600">Complete healthcare solutions.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="doctors" class="py-24 px-6">
+  <div class="max-w-7xl mx-auto">
+    <div class="flex justify-between items-center mb-12" data-aos="fade-up">
+      <div>
+        <h2 class="text-5xl font-bold">Our Special Doctors</h2>
+        <p class="text-xl text-gray-600 mt-3">Exceptional team of specialist doctors.</p>
+      </div>
+      <div class="flex gap-3">
+        <button onclick="prevDoctor()" class="w-12 h-12 bg-teal-50 text-teal-600 rounded-lg flex items-center justify-center shadow-md hover:bg-teal-100 transition">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <button onclick="nextDoctor()" class="w-12 h-12 bg-teal-500 text-white rounded-lg flex items-center justify-center shadow-md hover:bg-teal-600 transition">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+    <div class="overflow-hidden">
+      <div id="doctorsCarousel" class="flex gap-8 transition-transform duration-500 ease-in-out">
+        <div class="doctor-card bg-white rounded-3xl shadow-xl overflow-hidden flex-shrink-0 w-80" data-aos="fade-up">
+          <img src="./about.jpg" alt="Dr. Soni Bharti" class="w-full h-96 object-cover">
+          <div class="p-6 text-center bg-white"><h3 class="text-xl font-bold">Dr. Soni Bharti</h3><p class="text-teal-600 font-medium">Cardiologist</p></div>
+        </div>
+        <div class="doctor-card bg-white rounded-3xl shadow-xl overflow-hidden flex-shrink-0 w-80" data-aos="fade-up">
+          <img src="./doc1.jpg" alt="Dr. Paresh Rawal" class="w-full h-96 object-cover">
+          <div class="p-6 text-center bg-white"><h3 class="text-xl font-bold">Dr. Paresh Rawal</h3><p class="text-teal-600 font-medium">Neurosurgeon</p></div>
+        </div>
+        <div class="doctor-card bg-white rounded-3xl shadow-xl overflow-hidden flex-shrink-0 w-80" data-aos="fade-up">
+          <img src="./doc3.jpg" alt="Dr. Munna Bhai" class="w-full h-96 object-cover">
+          <div class="p-6 text-center bg-white"><h3 class="text-xl font-bold">Dr. Munna Bhai</h3><p class="text-teal-600 font-medium">Dermatologist</p></div>
+        </div>
+        <div class="doctor-card bg-white rounded-3xl shadow-xl overflow-hidden flex-shrink-0 w-80" data-aos="fade-up">
+          <img src="./doc2.jpg" alt="Dr. Anita Sharma" class="w-full h-96 object-cover">
+          <div class="p-6 text-center bg-white"><h3 class="text-xl font-bold">Dr. Anita Sharma</h3><p class="text-teal-600 font-medium">Pediatrician</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-teal-50 py-16 px-6">
+  <div class="max-w-7xl mx-auto grid md:gap-12 md:grid-cols-4">
+    <div data-aos="fade-up">
+      <h2 class="text-3xl font-bold text-teal-600 mb-6">HealthCare</h2>
+      <p class="text-gray-600 leading-relaxed">We are honored to be a part of your healthcare journey and committed to delivering compassionate, personalized care.</p>
+    </div>
+    <div data-aos="fade-up" data-aos-delay="100">
+      <h3 class="font-bold text-xl mb-6 text-teal-700">About Us</h3>
+      <ul class="space-y-4">
+        <li><a href="#home" class="footer-link">Home</a></li>
+        <li><a href="#about" class="footer-link">About Us</a></li>
+        <li><a href="#" class="footer-link">Work With Us</a></li>
+        <li><a href="#" class="footer-link">Our Blog</a></li>
+        <li><a href="#" class="footer-link">Terms & Conditions</a></li>
+      </ul>
+    </div>
+    <div data-aos="fade-up" data-aos-delay="200">
+      <h3 class="font-bold text-xl mb-6 text-teal-700">Services</h3>
+      <ul class="space-y-4">
+        <li><a href="#" class="footer-link">Search Terms</a></li>
+        <li><a href="#" class="footer-link">Advance Search</a></li>
+        <li><a href="#" class="footer-link">Privacy Policy</a></li>
+        <li><a href="#" class="footer-link">Suppliers</a></li>
+        <li><a href="#" class="footer-link">Our Stores</a></li>
+      </ul>
+    </div>
+    <div data-aos="fade-up" data-aos-delay="300">
+      <h3 class="font-bold text-xl mb-6 text-teal-700">Contact Us</h3>
+      <ul class="space-y-5">
+        <li class="footer-contact-item"><i class="fas fa-map-marker-alt text-xl"></i><span>Redfort Bridge Street, Delhi</span></li>
+        <li class="footer-contact-item"><i class="fas fa-envelope text-xl"></i><span>support@care.com</span></li>
+        <li class="footer-contact-item"><i class="fas fa-phone-alt text-xl"></i><span>(+91) 93456 87989</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="mt-12 text-center text-white bg-teal-600 py-6">
+    <p>Copyright ©2024 All rights reserved | This template is made with 🤍 by Maryam Noor</p>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
